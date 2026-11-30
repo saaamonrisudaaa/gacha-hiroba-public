@@ -21,6 +21,13 @@
     <description>ガチャひろばが保有する店舗データについて、「何件あるか」だけでなく、掲載根拠URLと確認日がどこまでそろっているか、営業時間・公表設置規模・アクセスなど各項目をどの程度確認できているかを集計しました。ページ内の数値は data/spots.js から生成時に再計算しています。</description>
   </item>
   <item>
+    <title>シープラ（#C-pla）の店舗一覧｜東京・全国の住所・営業時間・設置規模【2026年】</title>
+    <link>https://gacha-hiroba.com/guide/cpla-store-guide.html</link>
+    <guid isPermaLink="true">https://gacha-hiroba.com/guide/cpla-store-guide.html</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <description>シープラ（#C-pla）の店舗を探す人向けに、店舗または施設の確認元URLと確認日がそろう掲載分を1ページで比較します。2026年11月30日時点では全国56店で、そのうち東京都が25店です。北海道から九州まで13都道府県を含みますが、公式チェーン全体の完全な店舗一覧ではなく、ガチャひろばが根拠を確認できた範囲です。</description>
+  </item>
+  <item>
     <title>池袋のガチャガチャ設置場所5選｜東口・西口・サンシャインと24時間の店頭マシン</title>
     <link>https://gacha-hiroba.com/guide/ikebukuro.html</link>
     <guid isPermaLink="true">https://gacha-hiroba.com/guide/ikebukuro.html</guid>
@@ -40,13 +47,6 @@
     <guid isPermaLink="true">https://gacha-hiroba.com/releases/2026-10.html</guid>
     <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
     <description>メーカー公式情報で確認した2026年10月発売の新作ガチャ18商品を、発売時期・価格・メーカー別に整理しました。</description>
-  </item>
-  <item>
-    <title>シープラ（#C-pla）の店舗一覧｜東京・全国の住所・営業時間・設置規模【2026年】</title>
-    <link>https://gacha-hiroba.com/guide/cpla-store-guide.html</link>
-    <guid isPermaLink="true">https://gacha-hiroba.com/guide/cpla-store-guide.html</guid>
-    <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
-    <description>シープラ（#C-pla）の店舗を探す人向けに、店舗または施設の確認元URLと確認日がそろう掲載分を1ページで比較します。2026年10月27日の生成時点では全国48店で、そのうち東京都が25店です。北海道から九州まで12都道府県を含みますが、公式チェーン全体の完全な店舗一覧ではなく、ガチャひろばが根拠を確認できた範囲です。</description>
   </item>
   <item>
     <title>大阪・梅田のガチャガチャ設置場所5選｜大阪駅・阪急三番街・HEP FIVEを比較</title>
