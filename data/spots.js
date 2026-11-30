@@ -878,6 +878,22 @@ window.GH_SPOTS = [
     "verifiedAt": "2026-09-06"
   },
   {
+    "id": "hobbyquest-ikebukuro",
+    "brand": "HobbyQuest（ホビーリンク・ジャパン）",
+    "name": "HobbyQuest Produced by HLJ（ホビークエスト）",
+    "region": "kanto",
+    "pref": "東京都",
+    "area": "東京都・池袋",
+    "zip": "171-0014",
+    "address": "東京都豊島区池袋2丁目58-9 清水ビル101",
+    "hours": "店頭のカプセルトイは24時間（店内の営業日は公式案内を確認）",
+    "sourceUrl": "https://www.hlj.co.jp/hobbyquest/",
+    "verifiedAt": "2026-11-30",
+    "lat": 35.734884,
+    "lon": 139.706301,
+    "access": "池袋駅西口から徒歩約5分。清水ビル101の店頭にカプセルトイマシンを設置"
+  },
+  {
     "id": "caprak-ex-ikebukuro",
     "brand": "カプセル楽局",
     "name": "カプセル楽局EX 池袋店",

@@ -14,18 +14,32 @@
     <description>メーカー公式情報で確認した2026年11月発売の新作ガチャ17商品を、発売時期・価格・メーカー別に整理しました。</description>
   </item>
   <item>
+    <title>ガチャ店舗データ監査レポート｜確認状況・欠損率・情報充足率を公開</title>
+    <link>https://gacha-hiroba.com/guide/store-data-report.html</link>
+    <guid isPermaLink="true">https://gacha-hiroba.com/guide/store-data-report.html</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <description>ガチャひろばが保有する店舗データについて、「何件あるか」だけでなく、掲載根拠URLと確認日がどこまでそろっているか、営業時間・公表設置規模・アクセスなど各項目をどの程度確認できているかを集計しました。ページ内の数値は data/spots.js から生成時に再計算しています。</description>
+  </item>
+  <item>
+    <title>池袋のガチャガチャ設置場所5選｜東口・西口・サンシャインと24時間の店頭マシン</title>
+    <link>https://gacha-hiroba.com/guide/ikebukuro.html</link>
+    <guid isPermaLink="true">https://gacha-hiroba.com/guide/ikebukuro.html</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <description>池袋でガチャガチャを探すなら、まず「東口の駅周辺」「サンシャインシティ」「西口」のどこに行くかを決めましょう。大きな売り場で時間を使いたい日はサンシャインシティ、買い物の合間なら今いる出口側の店舗が候補になります。</description>
+  </item>
+  <item>
+    <title>東京23区のガチャスポット掲載分布｜区別・ブランド別に独自集計</title>
+    <link>https://gacha-hiroba.com/guide/tokyo-ward-gacha-data-report.html</link>
+    <guid isPermaLink="true">https://gacha-hiroba.com/guide/tokyo-ward-gacha-data-report.html</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <description>ガチャひろばで公開している東京都の店舗データを、23区内・23区外、区別、運営ブランド別に独自集計しました。数値は、掲載根拠URLと確認日の両方がある記録だけを対象に、data/spots.js からページ生成時に再計算します。</description>
+  </item>
+  <item>
     <title>2026年10月の新作ガチャ18商品｜発売時期・価格・メーカー</title>
     <link>https://gacha-hiroba.com/releases/2026-10.html</link>
     <guid isPermaLink="true">https://gacha-hiroba.com/releases/2026-10.html</guid>
     <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
     <description>メーカー公式情報で確認した2026年10月発売の新作ガチャ18商品を、発売時期・価格・メーカー別に整理しました。</description>
-  </item>
-  <item>
-    <title>ガチャ店舗データ監査レポート｜確認状況・欠損率・情報充足率を公開</title>
-    <link>https://gacha-hiroba.com/guide/store-data-report.html</link>
-    <guid isPermaLink="true">https://gacha-hiroba.com/guide/store-data-report.html</guid>
-    <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
-    <description>ガチャひろばが保有する店舗データについて、「何件あるか」だけでなく、掲載根拠URLと確認日がどこまでそろっているか、営業時間・公表設置規模・アクセスなど各項目をどの程度確認できているかを集計しました。ページ内の数値は data/spots.js から生成時に再計算しています。</description>
   </item>
   <item>
     <title>シープラ（#C-pla）の店舗一覧｜東京・全国の住所・営業時間・設置規模【2026年】</title>
@@ -124,20 +138,6 @@
     <guid isPermaLink="true">https://gacha-hiroba.com/guide/omori.html</guid>
     <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
     <description>大森駅周辺のガチャガチャ設置場所について、店舗・メーカーの確認元URLと確認日がそろう3店を掲載します。対象はJR大森駅改札外のNewDays付近、西友大森店3階のガシャポンバンダイオフィシャルショップ、イトーヨーカドー大森店のガチャコーナーです。駅名が同じでも、大田区側と品川区側の住所が含まれます。</description>
-  </item>
-  <item>
-    <title>池袋のガチャガチャ設置場所｜東口・西口・サンシャインの回り方</title>
-    <link>https://gacha-hiroba.com/guide/ikebukuro.html</link>
-    <guid isPermaLink="true">https://gacha-hiroba.com/guide/ikebukuro.html</guid>
-    <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
-    <description>池袋でガチャガチャを探すなら、まず「東口の駅周辺」「サンシャインシティ」「西口」のどこに行くかを決めましょう。大きな売り場で時間を使いたい日はサンシャインシティ、買い物の合間なら今いる出口側の店舗が候補になります。</description>
-  </item>
-  <item>
-    <title>東京23区のガチャスポット掲載分布｜区別・ブランド別に独自集計</title>
-    <link>https://gacha-hiroba.com/guide/tokyo-ward-gacha-data-report.html</link>
-    <guid isPermaLink="true">https://gacha-hiroba.com/guide/tokyo-ward-gacha-data-report.html</guid>
-    <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
-    <description>ガチャひろばで公開している東京都の店舗データを、23区内・23区外、区別、運営ブランド別に独自集計しました。数値は、掲載根拠URLと確認日の両方がある記録だけを対象に、data/spots.js からページ生成時に再計算します。</description>
   </item>
   <item>
     <title>東京の大型ガチャガチャスポット20選｜公表設置規模・エリア別の回り方【2026年版】</title>
