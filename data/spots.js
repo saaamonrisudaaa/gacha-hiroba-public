@@ -2074,6 +2074,34 @@ window.GH_SPOTS = [
     "verifiedAt": "2026-07-13"
   },
   {
+    "id": "gashapon-bandai-aeon-hiezu",
+    "brand": "ガシャポンバンダイオフィシャルショップ",
+    "name": "ガシャポンバンダイオフィシャルショップイオンモール日吉津店",
+    "region": "chugoku",
+    "pref": "鳥取県",
+    "area": "鳥取県・日吉津村",
+    "address": "鳥取県西伯郡日吉津村日吉津1160-1 イオンモール日吉津2F",
+    "lat": 35.44571008964286,
+    "lon": 133.38718911935507,
+    "zip": "689-3553",
+    "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001836",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "gashapon-bandai-koge",
+    "brand": "ガシャポンバンダイオフィシャルショップ",
+    "name": "ガシャポンバンダイオフィシャルショップ鳥取ブックセンター郡家店",
+    "region": "chugoku",
+    "pref": "鳥取県",
+    "area": "鳥取県・八頭町",
+    "address": "鳥取県八頭郡八頭町宮谷233-2",
+    "lat": 35.41640657267994,
+    "lon": 134.2565225967294,
+    "zip": "680-0463",
+    "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001188",
+    "verifiedAt": "2026-12-18"
+  },
+  {
     "id": "gashapon-bandai-aeonmall-tottori-kita",
     "brand": "ガシャポンバンダイオフィシャルショップ",
     "name": "ガシャポンバンダイオフィシャルショップイオンモール鳥取北店",
@@ -2084,7 +2112,7 @@ window.GH_SPOTS = [
     "lat": 35.524691199950055,
     "lon": 134.2015493936938,
     "sourceUrl": "https://gashapon.jp/shop/shop.php?shop_code=S90001635",
-    "verifiedAt": "2026-07-13"
+    "verifiedAt": "2026-12-18"
   },
   {
     "id": "gashapon-bandai-plant-izumo",

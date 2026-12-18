@@ -13,12 +13,66 @@
       price: 1回いくらかと種類数。公式ページで確認できた場合だけ入れます。
    =========================================================================== */
 /* 一次情報を実際に再確認した日。生成処理を走らせただけでは更新しないこと。 */
-window.GH_RELEASES_CHECKED_ON = '2026-11-30';
+window.GH_RELEASES_CHECKED_ON = '2026-12-18';
 
 window.GH_RELEASES = [
   {
-    date: '2026-12-01',
-    label: '12月予定（発売週未定）',
+    date: '2026-12-21',
+    label: '12月第4週より順次',
+    title: '“ディズニーキャラクター” ふわふわフロッキードール2',
+    maker: 'バンダイ（ガシャポン）',
+    price: '1回400円／全4種',
+    note: '淡い色と起毛した表面が特徴のディズニーキャラクターフィギュア第2弾。',
+    source: 'https://gashapon.jp/products/detail.php?jan_code=4582770054675000'
+  },
+  {
+    date: '2026-12-21',
+    label: '12月第4週より順次',
+    title: '“ディズニーキャラクター” ボンボンドロップミニチュアチャーム',
+    maker: 'バンダイ（ガシャポン）',
+    price: '1回400円／全5種',
+    note: 'ディズニー柄のボンボンドロップシールを、つやのある立体的なミニチャームに。',
+    source: 'https://gashapon.jp/products/detail.php?jan_code=4582770054668000'
+  },
+  {
+    date: '2026-12-21',
+    label: '12月第4週より順次',
+    title: '“ディズニーキャラクター” ふんわりすやすやスイング',
+    maker: 'バンダイ（ガシャポン）',
+    price: '1回400円／全4種',
+    note: 'パール塗装の月や雲の上で眠るディズニーキャラクターのマスコットチャーム。',
+    source: 'https://gashapon.jp/products/detail.php?jan_code=4582770054637000'
+  },
+  {
+    date: '2026-12-21',
+    label: '12月第4週より順次',
+    title: 'ポケットモンスター 組立可動！メガライチュウX・メガライチュウY',
+    maker: 'バンダイ（ガシャポン）',
+    price: '1回800円／全2種',
+    note: 'メガライチュウXとメガライチュウYを組み立てて、ポーズを変えて楽しめる可動フィギュア。',
+    source: 'https://gashapon.jp/products/detail.php?jan_code=4582770054156000'
+  },
+  {
+    date: '2026-12-21',
+    label: '12月第4週より順次',
+    title: 'たまごっち シャカシャカテトラチャーム',
+    maker: 'バンダイ（ガシャポン）',
+    price: '1回400円／全6種',
+    note: '三角形の透明パッケージの中で、たまごっちのフィギュアと小物が揺れるチャーム。',
+    source: 'https://gashapon.jp/products/detail.php?jan_code=4582770027297000'
+  },
+  {
+    date: '2026-12-21',
+    label: '12月第4週より順次',
+    title: 'クレヨンしんちゃん おもちゃスイング',
+    maker: 'バンダイ（ガシャポン）',
+    price: '1回400円／全5種',
+    note: 'ボタンが押せるしんちゃんカメラや、タイヤが回るぶりぶりざえもんビークルなど、動かして遊べるチャーム。',
+    source: 'https://gashapon.jp/products/detail.php?jan_code=4582770027259000'
+  },
+  {
+    date: '2026-12-21',
+    label: '12月第4週より順次',
     title: 'SKZOO ミニチュアパッケージチャーム',
     maker: 'バンダイ（ガシャポン）',
     price: '1回400円／全8種',
@@ -26,8 +80,8 @@ window.GH_RELEASES = [
     source: 'https://gashapon.jp/products/detail.php?jan_code=4582770026863000'
   },
   {
-    date: '2026-12-14',
-    label: '12月第3週より順次',
+    date: '2026-12-21',
+    label: '12月第4週より順次',
     title: 'ふわふわ大根おろしのねこちゃあぁぁん めじるしアクセサリー',
     maker: 'バンダイ（ガシャポン）',
     price: '1回300円／全5種',
@@ -44,8 +98,8 @@ window.GH_RELEASES = [
     source: 'https://gashapon.jp/products/detail.php?jan_code=4582770070675000'
   },
   {
-    date: '2026-12-01',
-    label: '12月予定（発売週未定）',
+    date: '2026-12-21',
+    label: '12月第4週より順次',
     title: '学園アイドルマスター ねむらせ隊',
     maker: 'バンダイ（ガシャポン）',
     price: '1回500円／全4種',
@@ -53,8 +107,8 @@ window.GH_RELEASES = [
     source: 'https://gashapon.jp/products/detail.php?jan_code=4582770071108000'
   },
   {
-    date: '2026-12-01',
-    label: '12月予定（発売週未定）',
+    date: '2026-12-07',
+    label: '12月第2週より順次',
     title: 'なめこ栽培キット ミニチュアパッケージチャーム',
     maker: 'バンダイ（ガシャポン）',
     price: '1回300円／全6種',
