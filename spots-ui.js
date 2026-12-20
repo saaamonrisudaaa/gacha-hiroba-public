@@ -207,9 +207,44 @@
   if (qs('enTopStores')) renderEnglishTop();
   if (document.querySelector('[data-gh-brand-nav]')) renderBrandNav();
   if (document.querySelector('[data-gh-new-spots]')) renderNewSpots();
+  if (document.querySelector('[data-gh-favorite-list]')) {
+    renderFavoriteSpots();
+    window.addEventListener('pageshow', renderFavoriteSpots);
+    window.addEventListener('storage', function (event) {
+      if (event.key === 'gh-favorite-spots-v1' || event.key === null) renderFavoriteSpots();
+    });
+  }
   if (document.querySelector('[data-gh-releases]')) renderReleases();
   if (document.querySelector('[data-gh-tophero-chips]')) renderHeroChips();
   if (document.querySelector('[data-gh-release-hub]')) wireReleaseHubLinks();
+
+  function renderFavoriteSpots() {
+    var list = document.querySelector('[data-gh-favorite-list]');
+    var status = document.querySelector('[data-gh-favorite-status]');
+    var ids = [];
+    try {
+      // Read the existing shop-detail favorites; do not write or transmit them.
+      var saved = JSON.parse(window.localStorage.getItem('gh-favorite-spots-v1') || '[]');
+      if (Array.isArray(saved)) ids = saved.filter(function (id) { return typeof id === 'string'; });
+    } catch (e) { /* Storage may be disabled or malformed. */ }
+    var unique = Array.from(new Set(ids.slice().reverse()));
+    var shops = unique.map(function (id) {
+      return Object.prototype.hasOwnProperty.call(byId, id) ? byId[id] : null;
+    }).filter(Boolean);
+    list.innerHTML = shops.map(function (store) {
+      return '<li><a href="' + spotUrl(store.id) + '">' + esc(store.name) + '</a>' +
+        (isPreOpen(store) ? openBadge(store) : '') +
+        '<small class="gh-trending-list__area">' + esc(store.area) + '</small></li>';
+    }).join('');
+    list.hidden = !shops.length;
+    var help = shops.length
+      ? '新しく登録した順に表示しています。お気に入りは、このブラウザにだけ保存されます。'
+      : '店舗詳細の「♡ お気に入り登録」を押すと、同じブラウザで次に開いたときにここから見られます。';
+    if (unique.length > shops.length) {
+      help += ' 現在掲載されていないお店は表示していません。';
+    }
+    if (status && status.textContent !== help) status.textContent = help;
+  }
 
   function wireReleaseHubLinks() {
     var releases = window.GH_RELEASES || [];

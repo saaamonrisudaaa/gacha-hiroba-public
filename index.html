@@ -26,7 +26,7 @@
   <script src="data/spots.js" defer></script>
   <script src="data/articles.js?v=20260908-visuals" defer></script>
   <script src="data/releases.js" defer></script>
-  <script src="spots-ui.js?v=20260921-map" defer></script>
+  <script src="spots-ui.js?v=20261219-favorites" defer></script>
   <script src="script.js?v=20260921-map" defer></script>
   <script type="application/ld+json">
   {
@@ -166,10 +166,26 @@
           </nav>
         </div>
 
-        <!-- メーカー公式情報を確認した発売データから、直近発売分と発売予定を表示する。 -->
-        <section class="gh-section gh-sec--tight gh-hot-sec">
+        <section class="gh-section gh-sec--tight" aria-labelledby="revisit-title">
           <div class="gh-section__header">
-            <h2 class="gh-section__title">
+            <h2 id="revisit-title" class="gh-section__title">次のガチャ巡り</h2>
+          </div>
+          <p class="gh-detail-note">前に保存したお店を開くか、新作を見つけて次に行くお店を探せます。</p>
+          <nav class="gh-station-guides" aria-label="ガチャ巡りのショートカット">
+            <div>
+              <a href="#new-releases">新作・発売予定を見る</a>
+              <a href="/news.html">新着ガイド・更新情報を見る</a>
+            </div>
+          </nav>
+          <h3>お気に入りのお店</h3>
+          <p class="gh-detail-note" data-gh-favorite-status aria-live="polite">店舗詳細の「♡ お気に入り登録」を押すと、同じブラウザで次に開いたときにここから見られます。</p>
+          <ul class="gh-trending-list" data-gh-favorite-list hidden></ul>
+        </section>
+
+        <!-- メーカー公式情報を確認した発売データから、直近発売分と発売予定を表示する。 -->
+        <section id="new-releases" class="gh-section gh-sec--tight gh-hot-sec" aria-labelledby="new-releases-title">
+          <div class="gh-section__header">
+            <h2 id="new-releases-title" class="gh-section__title">
               <span class="gh-live-dot" aria-hidden="true" hidden></span><span data-gh-hot-heading>新作・発売予定のガチャ</span>
             </h2>
             <a href="/releases/2026-12.html" class="gh-section__more gh-release-hub-link" data-gh-release-hub data-gh-release-page-link>新作発売一覧ページへ →</a>
