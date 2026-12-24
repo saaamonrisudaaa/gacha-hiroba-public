@@ -11445,5 +11445,20 @@ window.GH_SPOTS = [
     "sourceUrl": "https://toshin.jpn.com/shop/%e3%82%a4%e3%82%aa%e3%83%b3%e3%83%a2%e3%83%bc%e3%83%ab%e6%9c%ad%e5%b9%8c%e7%99%ba%e5%af%92%e5%ba%97/",
     "verifiedAt": "2026-12-18",
     "machines": 502
+  },
+  {
+    "id": "cpla-prism-harajuku",
+    "brand": "#C-pla（シープラ）",
+    "name": "#C-pla PRISM HARAJUKU店",
+    "pref": "東京都",
+    "region": "kanto",
+    "area": "東京都・原宿",
+    "zip": "150-0001",
+    "address": "東京都渋谷区神宮前1丁目8番6号 ダイアナ神宮前ビル 地下1階・1階・2階",
+    "tel": "070-1217-5149",
+    "hours": "10:00〜22:00",
+    "opensOn": "2026-12-24",
+    "sourceUrl": "https://toshin.jpn.com/shop/c-pla-prism-harajuku/",
+    "verifiedAt": "2026-12-25"
   }
 ];

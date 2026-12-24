@@ -5,7 +5,28 @@
   <link>https://gacha-hiroba.com/</link>
   <description>メーカー公式情報で確認した新作ガチャと、ガチャひろば運営者が作成した実用ガイドの更新情報を配信します。</description>
   <language>ja</language>
-  <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
+  <item>
+    <title>ガチャ店舗データ監査レポート｜確認状況・欠損率・情報充足率を公開</title>
+    <link>https://gacha-hiroba.com/guide/store-data-report.html</link>
+    <guid isPermaLink="true">https://gacha-hiroba.com/guide/store-data-report.html</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <description>ガチャひろばが保有する店舗データについて、「何件あるか」だけでなく、掲載根拠URLと確認日がどこまでそろっているか、営業時間・公表設置規模・アクセスなど各項目をどの程度確認できているかを集計しました。ページ内の数値は data/spots.js から生成時に再計算しています。</description>
+  </item>
+  <item>
+    <title>シープラ（#C-pla）の店舗一覧｜東京・全国の住所・営業時間・設置規模【2026年】</title>
+    <link>https://gacha-hiroba.com/guide/cpla-store-guide.html</link>
+    <guid isPermaLink="true">https://gacha-hiroba.com/guide/cpla-store-guide.html</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <description>2026年12月18日に確認した掲載店舗に、12月24日開業の原宿PRISM店を12月25日に追加しました。現在は33都道府県の300店を掲載しています。地域や店名で絞り込むと、住所、営業時間、設置規模、公式ページを確認できます。</description>
+  </item>
+  <item>
+    <title>東京23区のガチャスポット掲載分布｜区別・ブランド別に独自集計</title>
+    <link>https://gacha-hiroba.com/guide/tokyo-ward-gacha-data-report.html</link>
+    <guid isPermaLink="true">https://gacha-hiroba.com/guide/tokyo-ward-gacha-data-report.html</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <description>ガチャひろばで公開している東京都の店舗データを、23区内・23区外、区別、運営ブランド別に独自集計しました。数値は、掲載根拠URLと確認日の両方がある記録だけを対象に、data/spots.js からページ生成時に再計算します。</description>
+  </item>
   <item>
     <title>大阪・梅田のガチャガチャ設置場所5選｜大阪駅・阪急三番街・HEP FIVEを比較</title>
     <link>https://gacha-hiroba.com/guide/umeda.html</link>
@@ -28,25 +49,11 @@
     <description>メーカー公式情報で確認した2026年12月発売の新作ガチャ11商品を、発売時期・価格・メーカー別に整理しました。</description>
   </item>
   <item>
-    <title>ガチャ店舗データ監査レポート｜確認状況・欠損率・情報充足率を公開</title>
-    <link>https://gacha-hiroba.com/guide/store-data-report.html</link>
-    <guid isPermaLink="true">https://gacha-hiroba.com/guide/store-data-report.html</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <description>ガチャひろばが保有する店舗データについて、「何件あるか」だけでなく、掲載根拠URLと確認日がどこまでそろっているか、営業時間・公表設置規模・アクセスなど各項目をどの程度確認できているかを集計しました。ページ内の数値は data/spots.js から生成時に再計算しています。</description>
-  </item>
-  <item>
     <title>カプセル楽局の東京店舗一覧｜住所・営業時間・エリア別検索【2026年】</title>
     <link>https://gacha-hiroba.com/guide/capsule-rakkyoku-tokyo.html</link>
     <guid isPermaLink="true">https://gacha-hiroba.com/guide/capsule-rakkyoku-tokyo.html</guid>
     <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     <description>神田店は公式一覧で12月13日閉店と案内されています。門前仲町店の営業時間は10時〜22時です。祖師ヶ谷大蔵店は世田谷区祖師谷1丁目36番5号をご確認ください。</description>
-  </item>
-  <item>
-    <title>シープラ（#C-pla）の店舗一覧｜東京・全国の住所・営業時間・設置規模【2026年】</title>
-    <link>https://gacha-hiroba.com/guide/cpla-store-guide.html</link>
-    <guid isPermaLink="true">https://gacha-hiroba.com/guide/cpla-store-guide.html</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <description>2026年12月18日にトーシンの店舗紹介ページと照合した33都道府県の299店を掲載しています。地域や店名で絞り込むと、住所、営業時間、設置規模、公式ページを確認できます。</description>
   </item>
   <item>
     <title>錦糸町のガチャガチャ設置場所｜PARCO・マルイ・オリナスを南北比較【2026年】</title>
@@ -82,13 +89,6 @@
     <guid isPermaLink="true">https://gacha-hiroba.com/guide/ikebukuro.html</guid>
     <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     <description>池袋のガチャガチャは、大型店ならサンシャインシティ3階のガシャポンのデパート池袋総本店、東口で寄り道するならgashacoco、西口で探すならカプセル楽局やHobbyQuestの店頭マシンが候補です。池袋総本店は2027年の元日も11:00〜18:00に営業します。</description>
-  </item>
-  <item>
-    <title>東京23区のガチャスポット掲載分布｜区別・ブランド別に独自集計</title>
-    <link>https://gacha-hiroba.com/guide/tokyo-ward-gacha-data-report.html</link>
-    <guid isPermaLink="true">https://gacha-hiroba.com/guide/tokyo-ward-gacha-data-report.html</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <description>ガチャひろばで公開している東京都の店舗データを、23区内・23区外、区別、運営ブランド別に独自集計しました。数値は、掲載根拠URLと確認日の両方がある記録だけを対象に、data/spots.js からページ生成時に再計算します。</description>
   </item>
   <item>
     <title>立川のガチャガチャ設置場所｜駅前・立飛の大型店を比較【2026年】</title>
