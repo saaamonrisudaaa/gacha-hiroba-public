@@ -5,7 +5,21 @@
   <link>https://gacha-hiroba.com/</link>
   <description>メーカー公式情報で確認した新作ガチャと、ガチャひろば運営者が作成した実用ガイドの更新情報を配信します。</description>
   <language>ja</language>
-  <lastBuildDate>Sat, 26 Dec 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 00:00:00 GMT</lastBuildDate>
+  <item>
+    <title>横浜駅のガチャガチャ設置場所5選｜ビブレ・ヨドバシ・西口と東口を比較</title>
+    <link>https://gacha-hiroba.com/guide/yokohama.html</link>
+    <guid isPermaLink="true">https://gacha-hiroba.com/guide/yokohama.html</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <description>横浜駅でガチャガチャを探すときは、まず西口か東口を選び、建物と売り場の階をセットで確認しましょう。西口の横浜ビブレとエディオンはどちらも7階ですが別の建物です。ヨドバシの確認できたコーナーは北幸のマルチメディア横浜6階、東口のガチャガチャコレクションはスカイビル7階にあります。</description>
+  </item>
+  <item>
+    <title>大阪・梅田のガチャガチャ設置場所5選｜大阪駅・阪急三番街・HEP FIVEを比較</title>
+    <link>https://gacha-hiroba.com/guide/umeda.html</link>
+    <guid isPermaLink="true">https://gacha-hiroba.com/guide/umeda.html</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <description>大阪・梅田でガチャガチャを探すなら、JR大阪駅直結はルクア5階の#C-pla、阪急大阪梅田駅直結は阪急三番街北館1階の#C-pla、HEP FIVEは9階のガシャポンのデパートが候補です。ルクアとルクア イーレは別の建物です。</description>
+  </item>
   <item>
     <title>立川のガチャガチャ設置場所｜駅前・立飛の大型店を比較【2026年】</title>
     <link>https://gacha-hiroba.com/guide/tachikawa.html</link>
@@ -33,13 +47,6 @@
     <guid isPermaLink="true">https://gacha-hiroba.com/guide/tokyo-ward-gacha-data-report.html</guid>
     <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     <description>ガチャひろばで公開している東京都の店舗データを、23区内・23区外、区別、運営ブランド別に独自集計しました。数値は、掲載根拠URLと確認日の両方がある記録だけを対象に、data/spots.js からページ生成時に再計算します。</description>
-  </item>
-  <item>
-    <title>大阪・梅田のガチャガチャ設置場所5選｜大阪駅・阪急三番街・HEP FIVEを比較</title>
-    <link>https://gacha-hiroba.com/guide/umeda.html</link>
-    <guid isPermaLink="true">https://gacha-hiroba.com/guide/umeda.html</guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-    <description>大阪・梅田でガチャガチャを探すなら、JR大阪駅直結はルクア5階の#C-pla、阪急大阪梅田駅直結は阪急三番街北館1階の#C-pla、HEP FIVEは9階のガシャポンのデパートが候補です。ルクアとルクア イーレは別の建物です。</description>
   </item>
   <item>
     <title>2026年11月の新作ガチャ17商品｜発売時期・価格・メーカー</title>
@@ -131,13 +138,6 @@
     <guid isPermaLink="true">https://gacha-hiroba.com/guide/capsule-park-store-guide.html</guid>
     <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
     <description>カプセルパークを探すときは、最初に運営元の公式店舗一覧で地域を選び、店舗名に含まれる商業施設と売り場の階を確認します。このページでは、東京のキテラタウン調布・西友ひばりが丘、福島のアティ郡山、岩手の川徳の4店を比較できます。</description>
-  </item>
-  <item>
-    <title>横浜駅のガチャガチャ設置場所5選｜ビブレ・ヨドバシ・西口と東口を比較</title>
-    <link>https://gacha-hiroba.com/guide/yokohama.html</link>
-    <guid isPermaLink="true">https://gacha-hiroba.com/guide/yokohama.html</guid>
-    <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
-    <description>横浜駅でガチャガチャを探すときは、まず西口か東口を選び、建物と売り場の階をセットで確認しましょう。西口の横浜ビブレとエディオンはどちらも7階ですが別の建物です。ヨドバシの確認できたコーナーは北幸のマルチメディア横浜6階、東口のガチャガチャコレクションはスカイビル7階にあります。</description>
   </item>
   <item>
     <title>渋谷のガチャガチャ設置場所｜109・MAGNET・センター街・フクラスを比較</title>
