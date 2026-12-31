@@ -13,9 +13,26 @@
       price: 1回いくらかと種類数。公式ページで確認できた場合だけ入れます。
    =========================================================================== */
 /* 一次情報を実際に再確認した日。生成処理を走らせただけでは更新しないこと。 */
-window.GH_RELEASES_CHECKED_ON = '2026-12-18';
+window.GH_RELEASES_CHECKED_ON = '2027-01-01';
 
 window.GH_RELEASES = [
+  {
+    date: '2026-12-21',
+    label: '12月下旬より順次',
+    title: 'はむにぎり つながるマスコットチャーム',
+    maker: 'ケイカンパニー',
+    price: '1回500円／全4種',
+    note: '手の金具と足のループで連結できる、きなこ・おもち・みたらし・ごまきちの4種。店舗ごとの入荷・在庫は未確認。',
+    source: 'https://x.com/kcompany_osaka/status/2133396773515243559'
+  },
+  {
+    date: '2026-12-01',
+    label: '12月発売',
+    title: 'はむにぎり ふわふわ巾着',
+    price: '1回400円／全4種',
+    note: '#C-pla限定。2027年4月頃から順次再販予定。再販開始日・在庫は店舗ごとに異なります。',
+    source: 'https://x.com/Hamunigiri/status/2133414662566023343'
+  },
   {
     date: '2026-12-21',
     label: '12月第4週より順次',
@@ -114,158 +131,5 @@ window.GH_RELEASES = [
     price: '1回300円／全6種',
     note: 'なめこのフィギュアを、食品売り場のパッケージを思わせるブリスターに収めたチャーム。',
     source: 'https://gashapon.jp/products/detail.php?jan_code=4582770071115000'
-  },
-  {
-    date: '2026-11-16',
-    label: '11月第4週より順次',
-    title: 'ニャンちゅう カラフルマルチチャーム',
-    maker: 'バンダイ（ガシャポン）',
-    price: '1回400円／全5種',
-    note: '色違いのニャンちゅうにロゴプレートを添えたチャーム。バッグに付けたり、コードをまとめたりできる。',
-    source: 'https://gashapon.jp/products/detail.php?jan_code=4582770081565000'
-  },
-  {
-    date: '2026-11-16',
-    label: '11月第4週より順次',
-    title: 'コンタック カラフルマルチチャーム',
-    maker: 'バンダイ（ガシャポン）',
-    price: '1回300円／全5種',
-    note: 'ミスターコンタックを題材にしたチャーム。キャラクターの中の小さなパーツが動く仕組み。',
-    source: 'https://gashapon.jp/products/detail.php?jan_code=4582770122138000'
-  },
-  {
-    date: '2026-11-16',
-    label: '11月第4週より順次',
-    title: 'サンリオキャラクターズ フロッキークリップ～ラテクマデザイン～',
-    maker: 'バンダイ（ガシャポン）',
-    price: '1回300円／全7種',
-    note: 'ラテクマ姿のサンリオキャラクターズをデザインしたクリップ。表面にフロッキー加工を施した全7種類。',
-    source: 'https://gashapon.jp/products/detail.php?jan_code=4582770129175000'
-  },
-  {
-    date: '2026-11-16',
-    label: '11月第4週より順次',
-    title: 'たまごっち めじるしアクセサリー 30th anniversary edition',
-    maker: 'バンダイ（ガシャポン）',
-    price: '1回300円／全8種',
-    note: '30周年の記念デザインを採用したたまごっちのアクセサリー。全8種類。',
-    source: 'https://gashapon.jp/products/detail.php?jan_code=4582770071023000'
-  },
-  {
-    date: '2026-11-16',
-    label: '11月第4週より順次',
-    title: '牧場物語 スイングコレクション',
-    maker: 'バンダイ（ガシャポン）',
-    price: '1回300円／全6種',
-    note: 'ゲームで世話をする動物たちを題材にしたスイング。牧場物語の世界を小さなマスコットで楽しめる。',
-    source: 'https://gashapon.jp/products/detail.php?jan_code=4582770071160000'
-  },
-  {
-    date: '2026-11-09',
-    label: '11月第3週より順次',
-    title: 'ポケットモンスター スイングコレクションType:Water',
-    maker: 'バンダイ（ガシャポン）',
-    price: '1回300円／全5種',
-    note: 'シャワーズ、ニョロゾ、スイクン、ラブカス、ポッチャマを収録した、みずタイプのスイング。',
-    source: 'https://gashapon.jp/products/detail.php?jan_code=4582770081770000'
-  },
-  {
-    date: '2026-11-02',
-    label: '11月第2週より順次',
-    title: 'まちぼうけ 冬の場合 その2',
-    maker: 'バンダイ（ガシャポン）',
-    price: '1回300円／全6種',
-    note: 'クリスマスツリー、雪うさぎ、だるまなど、冬を題材にしたフィギュア6種類。',
-    source: 'https://gashapon.jp/products/detail.php?jan_code=4582770094367000'
-  },
-  {
-    date: '2026-11-16',
-    label: '11月第4週より順次',
-    title: 'るかっぷミニチュアコレクション 銀魂',
-    maker: 'バンダイ（ガシャポン）',
-    price: '1回500円／全4種',
-    note: '坂田銀時、志村新八、神楽、土方十四郎の4人を小さな座り姿で立体化。',
-    source: 'https://gashapon.jp/products/detail.php?jan_code=4535123852138000'
-  },
-  {
-    date: '2026-11-16',
-    label: '11月第4週より順次',
-    title: 'サンリオキャラクターズ 星座スイングマスコットPART2',
-    maker: 'バンダイ（ガシャポン）',
-    price: '1回400円／全6種',
-    note: '星座のマークを添えたチャーム。マイメロディやシナモロールなど全6種類。',
-    source: 'https://gashapon.jp/products/detail.php?jan_code=4582770070781000'
-  },
-  {
-    date: '2026-11-09',
-    label: '11月第3週より順次',
-    title: 'メゾピアノ グッズコレクション',
-    maker: 'バンダイ（ガシャポン）',
-    price: '1回400円／全8種',
-    note: 'スライドミラー、ティッシュポーチ、めじるしアクセサリーの3タイプを全8種類で展開。',
-    source: 'https://gashapon.jp/products/detail.php?jan_code=4582770129830000'
-  },
-  {
-    date: '2026-11-16',
-    label: '11月第4週より順次',
-    title: '東野圭吾 『ガリレオ』シリーズ ブックチャーム',
-    maker: 'バンダイ（ガシャポン）',
-    price: '1回300円／全11種',
-    note: 'シリーズ作品の表紙を題材にしたブックチャーム。しおりとして使える全11種類。',
-    source: 'https://gashapon.jp/products/detail.php?jan_code=4570118185099000'
-  },
-  {
-    date: '2026-11-02',
-    label: '11月第2週より順次',
-    title: 'パワーパフ ガールズ めじるしアクセサリー3',
-    maker: 'バンダイ（ガシャポン）',
-    price: '1回300円／全7種',
-    note: 'ブロッサム、バブルス、バターカップなどを集めた、めじるしアクセサリー第3弾。',
-    source: 'https://gashapon.jp/products/detail.php?jan_code=4570118181541000'
-  },
-  {
-    date: '2026-11-02',
-    label: '11月第2週より順次',
-    title: 'ジュエルペット キラキラミラー風コレクション',
-    maker: 'バンダイ（ガシャポン）',
-    price: '1回400円／全6種',
-    note: '背面のミラー風シールとラインストーンを組み合わせたチャーム。全6種類。',
-    source: 'https://gashapon.jp/products/detail.php?jan_code=4570118186904000'
-  },
-  {
-    date: '2026-11-01',
-    label: '11月第1週より順次',
-    title: 'プリキュアオールスターズ 変身めじるしアクセサリー２',
-    maker: 'バンダイ（ガシャポン）',
-    price: '1回300円／全5種',
-    note: '歴代プリキュアの変身アイテムを小さなアクセサリーにした第2弾。全5種類。',
-    source: 'https://gashapon.jp/products/detail.php?jan_code=4570118206565000'
-  },
-  {
-    date: '2026-11-01',
-    label: '11月第1週より順次',
-    title: 'プリキュアオールスターズ 変身ダイキャストチャーム＆パッケージ5',
-    maker: 'バンダイ（ガシャポン）',
-    price: '1回400円／全10種',
-    note: '変身アイテムの金属製チャームと玩具パッケージのミニチュアを組み合わせた第5弾。2種類の接続仕様で全10種。',
-    source: 'https://gashapon.jp/products/detail.php?jan_code=4582770026689000'
-  },
-  {
-    date: '2026-11-02',
-    label: '11月第2週より順次',
-    title: 'ドラえもん ベーカリーチャーム',
-    maker: 'バンダイ（ガシャポン）',
-    price: '1回300円／全5種',
-    note: 'ドラえもんをパンに見立てた、袋入りのスクイーズマスコットチャーム。全5種類。',
-    source: 'https://gashapon.jp/products/detail.php?jan_code=4570118185587000'
-  },
-  {
-    date: '2026-11-02',
-    label: '11月第2週より順次',
-    title: 'お文具といっしょ カプセルラバーマスコット～おでんであったまるんです～',
-    maker: 'バンダイ（ガシャポン）',
-    price: '1回300円／全7種',
-    note: 'おでんの具に扮したお文具さんと仲間たちを描くラバーマスコット。ガシャポン用の描き下ろしデザイン。',
-    source: 'https://gashapon.jp/products/detail.php?jan_code=4582770054026000'
   }
 ];
