@@ -1469,6 +1469,22 @@ window.GH_SPOTS = [
     "access": "東京駅 八重洲口 東京駅一番街 B1F（東京キャラクターストリート内）・バンダイオフィシャルショップ併設"
   },
   {
+    "id": "gashadepa-yokohama-wp",
+    "brand": "ガシャポンのデパート",
+    "name": "ガシャポンのデパート 横浜ワールドポーターズ店",
+    "region": "kanto",
+    "pref": "神奈川県",
+    "area": "神奈川県・みなとみらい",
+    "address": "神奈川県横浜市中区新港2-2-1 横浜ワールドポーターズ 2F",
+    "hours": "10:30〜21:00",
+    "machines": 1610,
+    "sourceUrl": "https://bandainamco-am.co.jp/others/capsule-toy-store/store/yokohama-wp/",
+    "verifiedAt": "2026-12-31",
+    "lat": 35.4535,
+    "lon": 139.6395,
+    "access": "みなとみらい駅クイーンズスクエア連絡口・馬車道駅4番出口からそれぞれ徒歩約5分（運営元案内）。施設休館日に準じる。"
+  },
+  {
     "id": "gashadepa-edion-yokohama",
     "brand": "ガシャポンのデパート",
     "name": "ガシャポンのデパート エディオン横浜西口本店",
@@ -3093,12 +3109,13 @@ window.GH_SPOTS = [
     "area": "神奈川県・みなとみらい",
     "address": "神奈川県横浜市西区みなとみらい2-3-2 みなとみらい東急スクエア① 4F",
     "hours": "平日 11:00〜19:00／土日祝 11:00〜20:00",
-    "machines": 300,
-    "sourceUrl": "https://www.minatomirai-square.com/floor/detail/?cd=000427",
-    "verifiedAt": "2026-08-04",
+    "machines": 310,
+    "sourceUrl": "https://bandainamco-am.co.jp/others/gashapon-bandai-officialshop/store/minatomirai_sq/",
+    "verifiedAt": "2026-12-31",
+    "closedAfter": "2027-01-11",
     "lat": 35.4585,
     "lon": 139.6335,
-    "access": "みなとみらい駅直結のクイーンズスクエア横浜内。2024年12月19日オープンのバンダイ公式店で、300面にバンダイの新商品が並ぶ"
+    "access": "2027年1月11日（月・祝）を最終営業日として閉店予定（2026年12月11日公式発表）。みなとみらい駅直結、桜木町駅から徒歩約8分。"
   },
   {
     "id": "gachagacha-collection-yokohama-sky",
