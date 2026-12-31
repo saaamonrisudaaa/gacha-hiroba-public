@@ -11477,5 +11477,22 @@ window.GH_SPOTS = [
     "opensOn": "2026-12-24",
     "sourceUrl": "https://toshin.jpn.com/shop/c-pla-prism-harajuku/",
     "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "gashadepa-amipara-shimonosekiekiminami",
+    "brand": "ガシャポンのデパート",
+    "name": "ガシャポンのデパート アミパラ下関駅南店",
+    "region": "chugoku",
+    "pref": "山口県",
+    "area": "山口県・下関",
+    "zip": "750-0066",
+    "address": "山口県下関市東大和町1-3-15 アミパラ下関駅南店内",
+    "tel": "083-250-5501",
+    "hours": "10:00〜24:00",
+    "machines": 520,
+    "opensOn": "2026-12-18",
+    "sourceUrl": "https://bandainamco-am.co.jp/others/capsule-toy-store/store/amipara-shimonosekiekiminami/",
+    "verifiedAt": "2027-01-01",
+    "access": "下関駅から徒歩約9分（運営元案内）。2026年12月18日開業の520面の専門店。年末年始などは店舗の最新営業案内をご確認ください。"
   }
 ];

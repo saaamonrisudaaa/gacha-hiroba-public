@@ -17,7 +17,7 @@
     <title>ガチャ店舗データ監査レポート｜確認状況・欠損率・情報充足率を公開</title>
     <link>https://gacha-hiroba.com/guide/store-data-report.html</link>
     <guid isPermaLink="true">https://gacha-hiroba.com/guide/store-data-report.html</guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
     <description>ガチャひろばが保有する店舗データについて、「何件あるか」だけでなく、掲載根拠URLと確認日がどこまでそろっているか、営業時間・公表設置規模・アクセスなど各項目をどの程度確認できているかを集計しました。ページ内の数値は data/spots.js から生成時に再計算しています。</description>
   </item>
   <item>
