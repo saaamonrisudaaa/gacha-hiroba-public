@@ -14,11 +14,32 @@
     <description>メーカー公式情報で確認した2026年12月発売の新作ガチャ13商品を、発売時期・価格・メーカー別に整理しました。</description>
   </item>
   <item>
+    <title>2027年1月の新作ガチャ11商品｜発売時期・価格・メーカー</title>
+    <link>https://gacha-hiroba.com/releases/2027-01.html</link>
+    <guid isPermaLink="true">https://gacha-hiroba.com/releases/2027-01.html</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <description>メーカー公式情報で確認した2027年1月発売の新作ガチャ11商品を、発売時期・価格・メーカー別に整理しました。</description>
+  </item>
+  <item>
     <title>ガチャ店舗データ監査レポート｜確認状況・欠損率・情報充足率を公開</title>
     <link>https://gacha-hiroba.com/guide/store-data-report.html</link>
     <guid isPermaLink="true">https://gacha-hiroba.com/guide/store-data-report.html</guid>
     <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
     <description>ガチャひろばが保有する店舗データについて、「何件あるか」だけでなく、掲載根拠URLと確認日がどこまでそろっているか、営業時間・公表設置規模・アクセスなど各項目をどの程度確認できているかを集計しました。ページ内の数値は data/spots.js から生成時に再計算しています。</description>
+  </item>
+  <item>
+    <title>池袋のガチャガチャ設置場所5選｜東口・西口・サンシャインと24時間の店頭マシン</title>
+    <link>https://gacha-hiroba.com/guide/ikebukuro.html</link>
+    <guid isPermaLink="true">https://gacha-hiroba.com/guide/ikebukuro.html</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <description>池袋のガチャガチャは、大型店ならサンシャインシティ3階のガシャポンのデパート池袋総本店、東口で寄り道するならgashacoco、西口で探すならカプセル楽局やHobbyQuestの店頭マシンが候補です。総本店の公式店舗案内では設置数3,220面、通常10:00〜21:00です。元日の短縮営業は下記に分けて掲載しています。</description>
+  </item>
+  <item>
+    <title>東京の大型ガチャガチャスポット20選｜公表設置規模・エリア別の回り方</title>
+    <link>https://gacha-hiroba.com/guide/tokyo-large-gacha-guide.html</link>
+    <guid isPermaLink="true">https://gacha-hiroba.com/guide/tokyo-large-gacha-guide.html</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <description>東京都内でガチャガチャを探すとき、店舗数だけを並べても実際の行き先は決めにくいものです。このガイドでは、ガチャひろばの掲載店のうち、店舗・ブランド・商業施設などの確認元URLと確認日があり、設置規模の公表値を確認できた店舗を対象に、数値による参考順で20店を紹介します。表と店舗詳細は元データから生成し、店舗情報が更新されたときは固定URLのまま再計算します。</description>
   </item>
   <item>
     <title>秋葉原のガチャガチャ設置場所｜駅改札内・電気街・末広町の3店比較</title>
@@ -98,13 +119,6 @@
     <description>新宿でガチャガチャを探すときは、店舗数より先に「東口・新宿三丁目」「西口」「歌舞伎町・サブナード」のどこへ行くかを決めると迷いにくくなります。このページは、店舗・ブランド・施設などの根拠URLと確認日がある新宿エリアの掲載店を、住所、営業時間、公表設置規模で比較します。</description>
   </item>
   <item>
-    <title>池袋のガチャガチャ設置場所5選｜東口・西口・サンシャインと24時間の店頭マシン</title>
-    <link>https://gacha-hiroba.com/guide/ikebukuro.html</link>
-    <guid isPermaLink="true">https://gacha-hiroba.com/guide/ikebukuro.html</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <description>池袋のガチャガチャは、大型店ならサンシャインシティ3階のガシャポンのデパート池袋総本店、東口で寄り道するならgashacoco、西口で探すならカプセル楽局やHobbyQuestの店頭マシンが候補です。池袋総本店は2027年の元日も11:00〜18:00に営業します。</description>
-  </item>
-  <item>
     <title>2026年10月の新作ガチャ18商品｜発売時期・価格・メーカー</title>
     <link>https://gacha-hiroba.com/releases/2026-10.html</link>
     <guid isPermaLink="true">https://gacha-hiroba.com/releases/2026-10.html</guid>
@@ -152,13 +166,6 @@
     <guid isPermaLink="true">https://gacha-hiroba.com/guide/omori.html</guid>
     <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
     <description>大森駅周辺のガチャガチャ設置場所について、店舗・メーカーの確認元URLと確認日がそろう3店を掲載します。対象はJR大森駅改札外のNewDays付近、西友大森店3階のガシャポンバンダイオフィシャルショップ、イトーヨーカドー大森店のガチャコーナーです。駅名が同じでも、大田区側と品川区側の住所が含まれます。</description>
-  </item>
-  <item>
-    <title>東京の大型ガチャガチャスポット20選｜公表設置規模・エリア別の回り方【2026年版】</title>
-    <link>https://gacha-hiroba.com/guide/tokyo-large-gacha-guide.html</link>
-    <guid isPermaLink="true">https://gacha-hiroba.com/guide/tokyo-large-gacha-guide.html</guid>
-    <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
-    <description>東京都内でガチャガチャを探すとき、店舗数だけを並べても実際の行き先は決めにくいものです。このガイドでは、ガチャひろばの掲載店のうち、店舗・ブランド・商業施設などの確認元URLと確認日があり、設置規模の公表値を確認できた店舗を対象に、数値による参考順で20店を紹介します。表と店舗詳細は元データから生成し、店舗情報が更新されたときは固定URLのまま再計算します。</description>
   </item>
   <item>
     <title>欲しいガチャガチャはどこにある？設置場所・入荷の探し方と来店メモ</title>

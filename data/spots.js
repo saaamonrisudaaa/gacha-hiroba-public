@@ -191,12 +191,12 @@ window.GH_SPOTS = [
     "address": "東京都豊島区東池袋3-1-3 サンシャインシティ ワールドインポートマートビル 3F",
     "tel": "0570-076564",
     "hours": "10:00〜21:00",
-    "machines": 3775,
+    "machines": 3220,
     "sourceUrl": "https://bandainamco-am.co.jp/others/capsule-toy-store/store/ikebukuro/",
     "verifiedAt": "2026-09-08",
     "lat": 35.729,
     "lon": 139.72,
-    "access": "サンシャインシティ ワールドインポートマートビル 3F（バンダイナムコ Cross Store 東京内）",
+    "access": "サンシャインシティ ワールドインポートマートビル 3F（バンダイナムコ Cross Store 東京内・池袋駅徒歩約8分／東池袋駅徒歩約3分）",
     "editorial": {
       "theme": "large-store-outing",
       "guideSlug": "ikebukuro",
@@ -209,7 +209,7 @@ window.GH_SPOTS = [
         },
         {
           "label": "売り場の規模",
-          "text": "公式公表は3,775面です。面数は売り場規模の参考で、異なる商品の種類数や当日の在庫数とは一致しません。"
+          "text": "2027年1月1日時点の店舗公式案内の設置数は3,220面です。面数は商品の種類数や当日の在庫数とは一致しません。"
         },
         {
           "label": "来店前の確認",

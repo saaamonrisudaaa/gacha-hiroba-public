@@ -26,6 +26,95 @@ window.GH_RELEASES = [
     source: 'https://x.com/kenelestaff/status/2133511409359040598'
   },
   {
+    "date": "2027-01-08",
+    "label": "1月8日発売予定",
+    "title": "公害巨人 フィギュアコレクション",
+    "maker": "ケンエレファント",
+    "price": "1回500円／全5種",
+    "note": "Staaanの作品をミニチュア化。首と腕が動き、ボールチェーン付きのケースが付属。",
+    "source": "https://x.com/kenelestaff/status/2133510378927837603"
+  },
+  {
+    "date": "2027-01-08",
+    "label": "1月8日発売予定",
+    "title": "べろべろの神様 おまもりマスコット",
+    "maker": "ケンエレファント",
+    "price": "1回500円／全5種",
+    "note": "高知のお座敷遊びの歌に登場する神様を題材にした全5種。",
+    "source": "https://x.com/kenelestaff/status/2133510794637881674"
+  },
+  {
+    "date": "2027-01-12",
+    "label": "1月12日発売予定",
+    "title": "ビクター ヒストリカル ミニチュア コレクション 第2弾",
+    "maker": "ケンエレファント",
+    "price": "1回500円／全4種",
+    "note": "ニッパー、RC-550、VHSビデオデッキ、フリフリQ。フリフリQには色違いがあります。12月から1月12日へ発売予定が変更されました。",
+    "source": "https://x.com/kenelestaff/status/2135347844567724152"
+  },
+  {
+    "date": "2027-01-18",
+    "label": "1月第4週より順次",
+    "title": "森永乳業アイス めじるしアクセサリー",
+    "maker": "バンダイ（ガシャポン）",
+    "price": "1回300円／全7種",
+    "note": "森永乳業のアイスをモチーフにした目印アクセサリー。",
+    "source": "https://gashapon.jp/products/detail.php?jan_code=4582770140705000"
+  },
+  {
+    "date": "2027-01-31",
+    "label": "1月発売予定（日付未定）",
+    "title": "伊藤潤二グッズ Vol.2",
+    "maker": "ケンエレファント",
+    "note": "ハンカチ、チャーム、ポーチなど全5種。公式オンラインの商品ページではBOXパックを案内しており、カプセル単品価格の再確認待ちです。",
+    "source": "https://kenelestore.jp/en/products/junji-ito-goods-vol-2"
+  },
+  {
+    "date": "2027-01-31",
+    "label": "1月発売予定（日付未定）",
+    "title": "冷凍マンモス FROZEN MAMMOTH",
+    "maker": "ケンエレファント",
+    "price": "1回500円／全4種",
+    "note": "現代美術二等兵の作品をカラビナ付きミニチュアに。大人・仔・ファミリーパックなど。",
+    "source": "https://kenelestore.jp/products/gc0833c"
+  },
+  {
+    "date": "2027-01-31",
+    "label": "1月発売予定（日付未定）",
+    "title": "KENWOOD グッズコレクション",
+    "maker": "ケンエレファント",
+    "price": "1回400円／全4種",
+    "note": "KENWOODの製品やロゴを題材にしたトート、ポーチ、キーチェーン、ハンカチ。",
+    "source": "https://kenelestore.jp/products/gc0829c"
+  },
+  {
+    "date": "2027-01-31",
+    "label": "1月発売予定（日付未定）",
+    "title": "ロボット パルタ めじるしアクセサリー",
+    "maker": "バンダイ（ガシャポン）",
+    "price": "1回300円／全5種",
+    "note": "ロボット パルタのキャラクターを目印にできるアクセサリー。",
+    "source": "https://gashapon.jp/products/detail.php?jan_code=4582770068535000"
+  },
+  {
+    "date": "2027-01-31",
+    "label": "1月発売予定（日付未定）",
+    "title": "Capsuleトルソー 魔法騎士レイアース",
+    "maker": "バンダイ（ガシャポン）",
+    "price": "1回500円／全3種",
+    "note": "魔法騎士レイアースのモチーフをトルソー型で再現したシリーズ。",
+    "source": "https://gashapon.jp/products/detail.php?jan_code=4582769935084000"
+  },
+  {
+    "date": "2027-01-31",
+    "label": "1月発売予定（日付未定）",
+    "title": "aespa ミニチュアパッケージチャーム",
+    "maker": "バンダイ（ガシャポン）",
+    "price": "1回400円／全4種",
+    "note": "aespaを題材にしたミニチュアパッケージのチャーム。",
+    "source": "https://gashapon.jp/products/detail.php?jan_code=4570118186522000"
+  },
+  {
     date: '2026-12-21',
     label: '12月下旬より順次',
     title: 'はむにぎり つながるマスコットチャーム',

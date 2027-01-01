@@ -15,7 +15,7 @@
 - [大阪・梅田ガチャガチャガイド](https://gacha-hiroba.com/guide/umeda.html): 大阪・梅田のガチャガチャ5店を、ルクア5階・阪急三番街・HEP FIVE9階など建物別に比較。ルクア・阪急三番街・HEP FIVE店の年末年始営業も確認できます。
 - [横浜駅ガチャガチャガイド](https://gacha-hiroba.com/guide/yokohama.html): 横浜駅のガチャガチャ5店を公式情報で確認。ビブレ7階、エディオン7階、ヨドバシ6階、シープラ、東口スカイビルを営業時間・建物・地図で比較し、短時間で寄る店を選べます。2026〜2027年の年末年始の営業も案内します。
 - [カプセルパークの店舗案内](https://gacha-hiroba.com/guide/capsule-park-store-guide.html): カプセルパークの調布・ひばりヶ丘・アティ郡山・川徳の4店を公式情報で確認。住所、売り場の階、営業時間の確認先、公表面数と、全国の公式店舗一覧への入口をまとめました。
-- [池袋ガチャガチャガイド](https://gacha-hiroba.com/guide/ikebukuro.html): 池袋駅の東口・西口とサンシャインシティのガチャガチャ5店を比較。売り場の階・営業時間に加え、池袋総本店の2026〜2027年の年末年始営業を案内します。
+- [池袋ガチャガチャガイド](https://gacha-hiroba.com/guide/ikebukuro.html): 池袋駅の東口・西口とサンシャインシティのガチャガチャ5店を比較。池袋総本店の3,220面（店舗公式公表値）、池袋駅35番出口・東池袋駅からの行き方、通常営業時間と年末年始営業を案内します。
 - [秋葉原ガチャガチャガイド](https://gacha-hiroba.com/guide/akihabara.html): 秋葉原のガチャガチャ3店を比較。JR改札内3階のケンエレスタンド、電気街側4階のガシャポンのデパート、末広町駅徒歩2分のガチャポン会館の場所と営業時間、商品の確認先を紹介。
 - [渋谷ガチャガチャガイド](https://gacha-hiroba.com/guide/shibuya.html): 渋谷のガチャガチャ4店を建物と階で比較。SHIBUYA109とMAGNETの違い、センター街の階別営業時間、フクラスへの回り方を公式情報と地図付きで案内します。
 - [大森ガチャガチャガイド](https://gacha-hiroba.com/guide/omori.html): 大森駅周辺で現在の確認元があるガチャガチャ設置場所を、住所、営業時間、公表設置規模、確認日とともに比較。過去掲載店の扱いと来店前の確認方法も説明します。
@@ -28,7 +28,7 @@
 - [2026年夏の新店舗10店](https://gacha-hiroba.com/guide/new-gacha-shops-2026-summer.html): 2026年7〜8月にオープンした#C-pla・gashacocoの新店舗10店を、開店日、住所、営業時間、公表設置規模、駅・施設からのアクセスで独自比較。大阪・北海道・兵庫・岡山・鹿児島の来店前確認ポイントも解説します。
 - [店舗データ監査レポート](https://gacha-hiroba.com/guide/store-data-report.html): ガチャ店舗データ監査レポート｜確認状況・欠損率・情報充足率を公開
 - [東京23区データレポート](https://gacha-hiroba.com/guide/tokyo-ward-gacha-data-report.html): 東京23区のガチャスポット掲載分布｜区別・ブランド別に独自集計
-- [東京の大型店ガイド](https://gacha-hiroba.com/guide/tokyo-large-gacha-guide.html): 東京の大型ガチャガチャスポット20選｜公表設置規模・エリア別の回り方【2026年版】
+- [東京の大型店ガイド](https://gacha-hiroba.com/guide/tokyo-large-gacha-guide.html): 東京の大型ガチャガチャスポット20選｜公表設置規模・エリア別の回り方
 - [予算プランナー](https://gacha-hiroba.com/guide/gacha-budget-planner.html): ガチャ予算プランナー｜回せる回数・残額をその場で計算
 - [新作の探し方](https://gacha-hiroba.com/guide/guide-find-new.html): 欲しいガチャガチャはどこにある？設置場所・入荷の探し方と来店メモ
 
@@ -38,6 +38,7 @@
 - [2026-10の新作](https://gacha-hiroba.com/releases/2026-10.html): メーカー公式情報の発売時期・価格・種類数
 - [2026-11の新作](https://gacha-hiroba.com/releases/2026-11.html): メーカー公式情報の発売時期・価格・種類数
 - [2026-12の新作](https://gacha-hiroba.com/releases/2026-12.html): メーカー公式情報の発売時期・価格・種類数
+- [2027-01の新作](https://gacha-hiroba.com/releases/2027-01.html): メーカー公式情報の発売時期・価格・種類数
 
 ## 運営・情報の扱い
 - [運営者・編集方針](https://gacha-hiroba.com/about.html)
