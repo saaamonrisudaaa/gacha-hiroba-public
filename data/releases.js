@@ -17,6 +17,15 @@ window.GH_RELEASES_CHECKED_ON = '2027-01-01';
 
 window.GH_RELEASES = [
   {
+    date: '2027-01-08',
+    label: '1月8日発売予定',
+    title: 'クッキードッグ マスコットチャーム',
+    maker: 'ケンエレファント',
+    price: '1回500円／全5種',
+    note: '香港のアーティストLeo Loの犬のキャラクター。ラメや蓄光のバリエーションもあり、カラビナ付き。発売は1月8日予定で、店舗によって入荷日は異なります。',
+    source: 'https://x.com/kenelestaff/status/2133511409359040598'
+  },
+  {
     date: '2026-12-21',
     label: '12月下旬より順次',
     title: 'はむにぎり つながるマスコットチャーム',
